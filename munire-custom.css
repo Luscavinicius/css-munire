@@ -331,11 +331,11 @@ section#ns-section-video_1796214136044 {
 }
 
 /* =========================================================
-   SECAO HERO 
+   SECAO HERO (#ns-section-banners_1794859754698)
    ========================================================= */
 
 /* Aplica o degradê no container principal do banner da esquerda */
-#ns-block-banner_umfy {
+#ns-section-banners_1794859754698 #ns-block-banner_umfy {
   background-color: #e4ede3;
   background-image: 
     radial-gradient(circle at 12% 15%, rgba(242, 246, 241, 0.95) 0%, rgba(242, 246, 241, 0) 55%),
@@ -356,13 +356,13 @@ section#ns-section-video_1796214136044 {
 }
 
 /* DESKTOP (acima de 1140px) */
-#ns-block-banner_umfy .media-content.media-content-floating.media-content-center-left {
+#ns-section-banners_1794859754698 #ns-block-banner_umfy .media-content.media-content-floating.media-content-center-left {
   width: calc(260px + 27.8vw);
   min-width: 595px;
   max-width: 795px;
 }
 
-#ns-block-banner_umfy .h1 {
+#ns-section-banners_1794859754698 #ns-block-banner_umfy .h1 {
   font-weight: 500;
   color: #054139;
   font-size: 3rem;
@@ -397,8 +397,8 @@ section#ns-section-video_1796214136044 {
     line-height: 1.15 !important;
   }
 
-  /* Imagem da direita preenchendo 100% da altura sem esticar */
-  .banner-item {
+  /* Imagem da direita preenchendo 100% da altura sem esticar (isolado na seção Hero) */
+  #ns-section-banners_1794859754698 .banner-item {
     display: flex !important;
     flex-direction: column !important;
   }
