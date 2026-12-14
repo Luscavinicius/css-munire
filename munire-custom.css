@@ -1,0 +1,331 @@
+/* Hero Banner */
+#ns-block-banner_umfy .banner-image-container img {
+  opacity: 0 !important;
+}
+
+#ns-block-banner_umfy .banner-image-container {
+  background-color: #FFF !important;
+}
+
+/* =========================================================
+   HEADER ESTILO PÍLULAS GLASSMORPHISM (MUNIRE - NUVEMSHOP)
+   ========================================================= */
+@media (min-width: 768px) {
+  .js-head-main.head-main {
+    position: fixed !important;
+    top: 20px !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 1360px !important;
+    margin: 0 auto !important;
+    padding: 0 32px !important;
+    box-sizing: border-box !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    z-index: 999 !important;
+  }
+
+  .head-main .head-row {
+    display: contents !important;
+  }
+
+  .head-main .logo-container {
+    order: 1 !important;
+    height: 64px !important;
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 54px 0 22px !important;
+    background: rgba(255, 255, 255, 0.72) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-radius: 16px 0 0 16px !important;
+    margin: 0 !important;
+  }
+
+  .head-main .nav-desktop-container {
+    order: 2 !important;
+    height: 64px !important;
+    display: flex !important;
+    align-items: center !important;
+    padding: 0 20px 0 0 !important;
+    background: rgba(255, 255, 255, 0.72) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-radius: 0 16px 16px 0 !important;
+    margin-right: auto !important;
+    width: auto !important;
+  }
+
+  .head-main .js-nav-desktop-container,
+  .head-main .js-desktop-nav-col {
+    padding: 0 !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  .head-main .nav-desktop-list {
+    display: flex !important;
+    align-items: center !important;
+    gap: 32px !important;
+    margin: 0 !important;
+  }
+
+  .nav-desktop-list > .nav-item {
+    padding: 0px !important;
+  }
+
+  .head-main .logo-img {
+    max-height: 26px !important;
+    width: auto !important;
+    display: block !important;
+  }
+
+  .head-main .logo-text,
+  .head-main h1.logo-text {
+    color: #054139 !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+  }
+
+  .head-main .nav-desktop-uppercase {
+    text-transform: none !important;
+  }
+
+  .head-main .nav-main-item .nav-list-link {
+    color: #054139 !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    padding: 8px 0 !important;
+    text-transform: none !important;
+    letter-spacing: -0.01em !important;
+    transition: opacity 0.2s ease, background-color 0.2s ease !important;
+  }
+
+  .head-main .nav-main-item .nav-list-link:hover {
+    opacity: 0.75 !important;
+  }
+
+  .head-main .nav-main-item .nav-list-link-featured {
+    background-color: #DBF5D8 !important;
+    color: #054139 !important;
+    height: 40px !important;
+    padding: 0 16px !important;
+    border-radius: 10px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: 600 !important;
+  }
+
+  .head-main .nav-main-item .nav-list-link-featured:hover {
+    opacity: 1 !important;
+    background-color: #cceec8 !important;
+  }
+
+  .head-main .nav-list-link-icon {
+    display: none !important;
+  }
+
+  .head-main .utilities-group {
+    order: 3 !important;
+    height: 64px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+    padding: 0 24px !important;
+    background: rgba(255, 255, 255, 0.72) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-radius: 16px !important;
+  }
+
+  .head-main .search-container,
+  .head-main .menu-container {
+    display: none !important;
+  }
+
+  .head-main .header-account .header-icon,
+  .head-main .header-cart button.header-utility,
+  .head-main .header-cart .header-icon {
+    color: #054139 !important;
+    background: transparent !important;
+    border: none !important;
+    display: flex !important;
+    align-items: center !important;
+    position: relative !important;
+    transition: opacity 0.2s ease !important;
+  }
+
+  .head-main .header-account .header-icon:hover,
+  .head-main .header-cart button.header-utility:hover {
+    opacity: 0.7 !important;
+  }
+
+  .head-main .header-account .utility-icon,
+  .head-main .header-cart .utility-icon {
+    color: #054139 !important;
+    fill: currentColor !important;
+  }
+
+  .head-main .js-cart-widget-amount.badge {
+    background-color: #054139 !important;
+    color: #FFFFFF !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+  }
+
+  .head-main .nav-dropdown-content {
+    background-color: #FFFFFF !important;
+    border-radius: 12px !important;
+    margin-top: 8px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12) !important;
+  }
+
+  .head-main .nav-dropdown-content a {
+    color: #054139 !important;
+  }
+}
+
+.head-main .logo-container .logo-default,
+.head-main .logo-container .logo-img-container,
+.head-main .logo-container a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 0 !important;
+}
+
+.head-main .logo-container .logo-img {
+  display: block !important;
+  margin: 0 !important;
+}
+
+/* =========================================================
+   TABLET (767px até 1140px) - HEADER MUNIRE
+   ========================================================= */
+@media (min-width: 767px) and (max-width: 1140px) {
+  .js-head-main.head-main {
+    width: calc(100% - 64px) !important;
+    max-width: 745px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .head-main .logo-container {
+    padding: 0 28px 0 20px !important;
+  }
+
+  .head-main .nav-desktop-list {
+    gap: 18px !important;
+  }
+
+  .head-main .utilities-group {
+    padding: 0 18px !important;
+    gap: 14px !important;
+  }
+}
+
+/* =========================================================
+   CONTAINER GLOBAL MOBILE (MAX-WIDTH 380PX CENTRALIZADO)
+   ========================================================= */
+@media (max-width: 768px) {
+  .section .container,
+  .ns-section .container {
+    max-width: 380px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  section#ns-section-video_1796214136044 {
+    background-color: #EDF3F2;
+    padding-bottom: 0px !important;
+  }
+}
+
+/* Seção vídeo */
+section#ns-section-video_1796214136044 {
+  background-color: #EDF3F2;
+  padding-bottom: 92px;
+}
+
+/* =========================================================
+   PÁGINA DE CONTATO (FORMULÁRIO + IMAGEM LATERAL)
+   ========================================================= */
+@media (min-width: 769px) {
+  #MainContent:has(#ns-section-contact_form) {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 1280px !important;
+    margin: 0 auto !important;
+    padding-top: 80px !important;
+    padding-bottom: 0px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    row-gap: 32px !important;
+    column-gap: 80px !important;
+    box-sizing: border-box !important;
+  }
+
+  #MainContent:has(#ns-section-contact_form) #ns-section-heading {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  #MainContent:has(#ns-section-contact_form) #ns-section-heading .page-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  #ns-section-contact_form {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    max-width: 700px !important;
+    width: 100% !important;
+  }
+
+  #ns-section-custom_1797019177498 {
+    flex: 0 0 500px !important;
+    max-width: 500px !important;
+    width: 100% !important;
+  }
+
+  .d-grid.grid-md-2 {
+    display: block !important;
+    grid-template-columns: 1fr !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  #contact-form,
+  form.js-form {
+    width: 100% !important;
+    max-width: 650px !important;
+    grid-column: 1 / -1 !important;
+    margin: 0 !important;
+  }
+}
